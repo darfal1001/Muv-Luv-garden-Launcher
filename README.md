@@ -6,7 +6,7 @@
 
 **An unofficial launcher and auto-updater for _Muv-Luv Girls Garden X_ (EROLABS PC build), for Windows and Linux.**
 
-One button: **Install**, then **Update** when a new build is out, then **Start Game**, like the Honkai: Star Rail launcher.
+One button: **Install**, then **Update** when a new build is out, then **Start Game**
 
 [![Build](https://github.com/darfal1001/Muv-Luv-garden-Launcher/actions/workflows/build.yml/badge.svg)](https://github.com/darfal1001/Muv-Luv-garden-Launcher/actions/workflows/build.yml)
 [![Latest release](https://img.shields.io/github/v/release/darfal1001/Muv-Luv-garden-Launcher?label=download)](https://github.com/darfal1001/Muv-Luv-garden-Launcher/releases/latest)
