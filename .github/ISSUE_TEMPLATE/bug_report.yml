@@ -1,0 +1,40 @@
+name: Bug report
+description: Something isn't working
+labels: [bug]
+body:
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options: [Windows 10, Windows 11, Linux, Steam Deck, Other]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Launcher version
+      description: Shown in the top-right corner of the launcher.
+      placeholder: "1.0.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: how
+    attributes:
+      label: How do you run it?
+      options: [GardenLauncher.exe, Linux binary, garden_launcher.py]
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you click, what did you expect, and what happened instead? Include any error message.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: launcher.log
+      description: |
+        Windows: `%LOCALAPPDATA%\GardenLauncher\logs\launcher.log`
+        Linux: `~/.local/share/garden-launcher/logs/launcher.log`
+        ⚠️ Remove any tokens or session IDs from download links before posting.
+      render: text
